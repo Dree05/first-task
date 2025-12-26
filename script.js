@@ -1,14 +1,15 @@
-const header = document.getElementById("header");
+const navbar = document.getElementById("navbar");
 const hero = document.getElementById("hero");
+const footer = document.getElementById("footer");
 
-fetch("./navbar.html").then((response) => {
-  return response.text();
-}).then((data) => {
-  header.innerHTML = data;
-});
+fetch("komponen/navbar.html").then(snap => snap.text()).then(result => {
+    navbar.innerHTML = result;
+})
 
-fetch("./hero.html").then((response) => {
-  return response.text();
-}).then((data) => {
-  hero.innerHTML = data;
+fetch("komponen/hero.html").then(snap => snap.text()).then(result => {
+    hero.innerHTML = result;
+})
+
+fetch("komponen/footer.html").then(snap => snap.text()).then(result => {
+    footer.innerHTML = result;
 });
