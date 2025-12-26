@@ -1,3 +1,67 @@
+    body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: rgb(198, 37, 37);
+        }
+
+        .hero-section {
+            display: flex;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgb(255, 0, 0);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+
+        .hero-content {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .hero-content h1 {
+            color: white;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content p {
+            color: white;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .button {
+            background-color: #bf2222;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .button:hover {
+            background-color: #a80000;
+        }
+
+
+        .hero-image {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                flex-direction: column;
+            }
+        }
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
