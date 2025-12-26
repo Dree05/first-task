@@ -13,3 +13,12 @@ fetch("komponen/hero.html").then(snap => snap.text()).then(result => {
 fetch("komponen/footer.html").then(snap => snap.text()).then(result => {
     footer.innerHTML = result;
 });
+
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
