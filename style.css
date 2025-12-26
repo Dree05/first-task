@@ -61,7 +61,8 @@ body {
 
 .topnav .search-container button:hover {
   background: #ccc;
-  
+}
+
 body, html {
     height: 100%;
     margin: 0;
