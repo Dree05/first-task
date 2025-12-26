@@ -55,4 +55,8 @@ for (const s of siswa) {
             ${s.nama} - Nilai: ${s.nilai} (${status})
         </li>
     `;
+
+    for (let i = 1; i <= 3; i++) {
+        console.log(`Percobaan ke-${i} untuk ${s.nama}`);
+    }
 }
